@@ -67,7 +67,7 @@ Program hanya menampilkan 1 solusi
 Jika tidak ada solusi → akan ditampilkan pesan
 
 👨‍💻 Author
-Farhan & Dava
+Dava
 
 ⭐ Dukungan
 Kalau project ini membantu, jangan lupa kasih ⭐ di repository ya!
